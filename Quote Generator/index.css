@@ -1,0 +1,87 @@
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+body{
+    height:100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   background:linear-gradient(135deg,#373B44,#4286f4);
+   color:#DBEAFE;
+}
+
+.container{
+    width:500px;
+    background-color: #1E293B;
+    padding:40px;
+    border-radius: 18px;
+    box-shadow: 0,10px,25px,rgba(0,0,0,0.3);
+    text-align: center;
+}
+
+.container h1{
+    margin-bottom: 20px;
+    color:#d2dbe8;
+}
+
+.quote-box{
+    min-width: 180px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+#quote{
+    font-size: 22px;
+    color:#edf3fb;
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+#author{
+    color:#cfc7c7;
+}
+
+.buttons{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 30px;
+}
+
+button{
+    padding:12px 25px;
+    border: none;
+    cursor: pointer;
+    border-radius: 8px;
+    font-size: 16px;
+    background-color: #60A5FA;
+    color:#02153b;
+    transition:0.3s;
+}
+
+#newQuote{
+    background-color: #8c91ed;
+}
+
+#copyQuote{
+   background-color: #8deda2;; 
+}
+
+button:hover{
+    transform: scale(1.07);
+}
+
+#loading{
+    margin-top: 20px;
+    color:rgb(88, 88, 240);
+    display:none;
+}
+
+#error{
+    color:red;
+    margin-top: 15px;
+}
